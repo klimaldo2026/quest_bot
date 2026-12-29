@@ -8,7 +8,7 @@ from aiogram import Bot, Dispatcher, F, types
 from aiogram.filters import CommandStart
 from aiogram.types import FSInputFile
 
-BOT_TOKEN = os.environ["9195850373:AAHTgz6gmB1Fq2--85Qzp_ifqwI8C99H9x0"]
+BOT_TOKEN = os.environ["BOT_TOKEN"]
 BASE_DIR = Path(__file__).resolve().parent
 PHOTOS_DIR = BASE_DIR / "photos"
 PROGRESS_FILE = BASE_DIR / "progress.json"
